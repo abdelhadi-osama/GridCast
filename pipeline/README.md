@@ -71,11 +71,12 @@ prefect server start
 ```
 ### note :
 if you get any error related to shared file in the fea eng you can test with this :
-'''bash
+
+``bash
 cd ~/GridCast/pipeline
 export PYTHONPATH="/home/abdelhadi/GridCast:$PYTHONPATH"
 python main.py --no-tune # you use the options you wanna from advanced options
-'''
+```
 
 ### Advanced Options
 | Command | Description |
