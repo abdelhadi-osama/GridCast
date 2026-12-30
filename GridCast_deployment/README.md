@@ -287,7 +287,8 @@ offline/
 dashboard/
 shared/
 ```
-
+go to this file if you get /monitoring .env error
+📘 **Detailed monitoring documentation:** [`GridCast_deployment/monitoring/README.md`](GridCast_deployment/monitoring/README.md) 
 ---
 
 ## Step 1 result
