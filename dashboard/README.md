@@ -1199,6 +1199,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 
 ```bash
 # Terminal 2
+export PYTHONPATH="/home/abdelhadi/GridCast:$PYTHONPATH"  # if you get any error related to shared file like shared file not found 
 cd ~/GridCast/offline
 uvicorn api:app --host 0.0.0.0 --port 8001 --reload
 ```
